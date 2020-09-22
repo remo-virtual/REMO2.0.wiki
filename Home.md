@@ -24,5 +24,16 @@ Welcome to **REMO2.0** / **Shifu's classes** - An interface for online tutoring 
        <li>Realtime whiteboard</li>
        <li>Access to GitHub, GitLab, bitbucket profiles of students</li>
        <li>A lecture specific virtual environment</li>
+       <li>Incorporate the features as mentioned below</li>
+       <li>Give privileges to the person scheduling/hosting the meeting</li>
+       <li>Dashboard to notify about schedule</li>
    </ul>
 </div>
+
+<br>
+<h3>The Plan Ahead </h3>
+<li> Authentication & Authorisation</li>
+<li>Configuration & Installation</li>
+<li> Migrate to MERN stack</li>
+<li> Implement Multipeer</li>
+<li>Ensure every component works and have a back-up option</li>
